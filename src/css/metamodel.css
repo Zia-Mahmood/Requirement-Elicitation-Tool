@@ -1,0 +1,160 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+
+/* General container styling */
+.container {
+  width: 100vw; /* Full viewport width */
+  height: 100vh; /* Full viewport height */
+  padding: 20px;
+  background-color: rgb(34, 34, 34); /* Light blue background */
+  border-radius: 0; /* Remove border radius */
+  box-shadow: none; /* Remove shadow to blend with full screen */
+  overflow: auto; /* Allow scrolling if content overflows */
+}
+
+/* Headings */
+h1 {
+  text-align: center;
+  color: white; /* Dark blue color */
+  margin-bottom: 20px;
+  font-family: Poppins;
+}
+
+/* Label styling */
+.label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: white; /* Darker grey for better contrast */
+  font-family: Poppins;
+}
+
+/* Dropdown styling */
+.dropdown {
+  width: 98.5%;
+  padding: 10px;
+  font-size: 16px;
+  /* border: 1px solid #80bdff; Light blue border */
+  border-radius: 4px;
+  margin-bottom: 20px;
+  outline: none;
+  background-color: black; /* White background */
+  color: white;
+  font-family: Poppins;
+}
+
+/* Code editor styling */
+.code-editor {
+  width: 97%;
+  height: 450px;
+  padding: 10px;
+  font-family: "Courier New", monospace;
+  font-size: 14px;
+  background-color: rgb(51, 50, 50); /* Very light blue for readability */
+  /* border: 1px solid #80bdff; Matching the border color */
+  border-radius: 4px;
+  resize: none;
+  margin-bottom: 20px;
+  color: white;
+  font-family: Poppins;
+}
+.code-editor:focus {
+  border: 2px solid white; /* Yellow border on focus */
+}
+/* Upload section styling */
+.select-section {
+  margin-top: 20px;
+}
+
+/* Styling the file upload input */
+#fileUpload {
+  display: inline-block;
+  padding: 8px 12px;
+  font-size: 14px;
+  /* border: 1px solid #80bdff; Light blue border */
+  border-radius: 4px;
+  background-color: #ffffff; /* White background */
+  cursor: pointer;
+}
+
+/* Shift the upload button to the right */
+.upload-button {
+  padding: 10px 15px;
+  font-size: 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: -37px; /* Shift button up by reducing the margin */
+  float: right;
+  position: relative;
+  margin-right: 50px;
+  top: -10px; /* Adjust this value as needed */
+  font-family: Poppins;
+}
+
+.upload-button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+.upload-button:hover {
+  background-color: #0056b3;
+}
+
+/* Input focus styling */
+input[type="file"]:focus,
+textarea:focus,
+select:focus {
+  border-color: #004085; /* Dark blue focus border */
+  box-shadow: 0 0 5px rgba(0, 64, 133, 0.25); /* Dark blue shadow */
+  outline: none;
+}
+
+/* Add some hover effects */
+.dropdown:hover,
+#fileUpload:hover {
+  border-color: #004085; /* Darker blue on hover */
+}
+
+.error-message {
+  color: red;
+  font-weight: bold;
+  margin-top: 0px;
+  font-family: Poppins;
+}
+
+.select-section {
+  margin-top: 5px;
+}
+
+.label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: white;
+  font-family: Poppins;
+}
+
+/* Style for the custom file input button */
+.custom-file-label {
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 16px;
+  color: white;
+  background-color: #007bff; /* Blue background */
+  border-radius: 4px; /* Rounded corners */
+  cursor: pointer;
+  text-align: center;
+  margin-top: 0px;
+  font-family: Poppins;
+}
+
+.custom-file-label:hover {
+  background-color: #0056b3; /* Darker blue on hover */
+}
+
+/* Hide the default file input */
+#fileSelect {
+  display: none;
+}
