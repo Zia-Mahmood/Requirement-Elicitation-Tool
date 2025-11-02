@@ -1,5 +1,5 @@
 import React from "react";
-import "../css/aboutUs.css";
+import "../css/aboutus.css";
 const AboutUs = () => {
   // Sample data for the team members
   const teamMembers = [
